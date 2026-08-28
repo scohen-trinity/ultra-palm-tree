@@ -33,15 +33,22 @@ export default function HomeScreen() {
     <ThemedView style={styles.container}>
       <SafeAreaView style={styles.safeArea}>
         <ThemedView style={styles.heroSection}>
-          <AnimatedIcon />
+          {/* <AnimatedIcon /> */}
           <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
+            Welcome to mtg app
           </ThemedText>
         </ThemedView>
 
         <ThemedText type="code" style={styles.code}>
           get started
         </ThemedText>
+
+        <ThemedView type="backgroundElement" style={styles.stepContainer}>
+          <HintRow
+            title="Your collections"
+            hint={<ThemedText type="code">src/app/index.tsx</ThemedText>}
+          />
+        </ThemedView>
 
         <ThemedView type="backgroundElement" style={styles.stepContainer}>
           <HintRow
